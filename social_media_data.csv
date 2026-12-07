@@ -1,0 +1,13 @@
+post_id,platform,content_type,date,reach,impressions,likes,comments,shares,clicks
+1,Instagram,Reel,2026-01-02,3200,5100,420,38,70,180
+2,Facebook,Image,2026-01-04,1800,2900,160,15,22,75
+3,LinkedIn,Text,2026-01-06,2500,3800,95,24,15,140
+4,Instagram,Carousel,2026-01-08,4100,6200,510,51,85,260
+5,Facebook,Video,2026-01-10,2300,3500,190,20,30,95
+6,LinkedIn,Image,2026-01-12,2900,4400,130,18,19,160
+7,Instagram,Story,2026-01-14,1500,2200,110,12,14,55
+8,Facebook,Text,2026-01-16,2100,3300,80,10,8,90
+9,LinkedIn,Carousel,2026-01-18,3600,5400,220,31,42,210
+10,Instagram,Reel,2026-01-20,4700,7100,620,66,110,330
+11,Facebook,Image,2026-01-22,1950,3100,175,17,25,82
+12,LinkedIn,Text,2026-01-24,3100,4800,150,22,28,175
